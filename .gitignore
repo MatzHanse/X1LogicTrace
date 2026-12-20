@@ -1,0 +1,15 @@
+# Build
+bin/
+obj/
+.vs/
+*.user
+*.suo
+packages/
+
+# Lokale Einstellungen (Host, Benutzer, Trace-Signale) – nie einchecken
+X1LogicTrace.ini
+
+# Eigene Daten – können Gruppenadressen, Namen und im GPA-Export auch Passwörter enthalten
+*.gpa
+x1-logik-*.json
+x1-trace-*.csv
